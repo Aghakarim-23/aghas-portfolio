@@ -1,25 +1,26 @@
-import Header from './components/Header.jsx'
-import Hero from './components/Hero.jsx'
-import Projects from './components/Projects.jsx'
-import Contact from './components/Contact.jsx'
-import Footer from './components/Footer.jsx'
+import { lazy, Suspense } from 'react'
+import { Navigate, Route, Routes } from 'react-router'
+import Layout from './components/Layout.jsx'
+import Home from './pages/Home.jsx'
+
+// Standalone page — rendered outside the portfolio layout, loaded on demand.
+const LovePage = lazy(() => import('./pages/love/LovePage.jsx'))
 
 export default function App() {
   return (
-    <>
-      <a
-        href="#main"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:shadow"
-      >
-        Məzmuna keç
-      </a>
-      <Header />
-      <main id="main">
-        <Hero />
-        <Projects />
-        <Contact />
-      </main>
-      <Footer />
-    </>
+    <Routes>
+      <Route element={<Layout />}>
+        <Route index element={<Home />} />
+      </Route>
+      <Route
+        path="/aghakarim-aynur"
+        element={
+          <Suspense fallback={<div className="min-h-svh bg-lilac-50" />}>
+            <LovePage />
+          </Suspense>
+        }
+      />
+      <Route path="*" element={<Navigate to="/" replace />} />
+    </Routes>
   )
 }

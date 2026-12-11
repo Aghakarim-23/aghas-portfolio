@@ -7,6 +7,13 @@ export const projects = [
     demo: 'https://lumosconsulting.az/',
     source: '#',
   },
+  {
+    title: 'Ağakərim & Aynur',
+    description: 'Sevgi hekayəmiz, məktub, xatirə şəkilləri və Yeni il geri sayımı ilə ikimizə aid xüsusi bir səhifə.',
+    tags: ['React', 'React Router', 'Tailwind'],
+    // Internal route — opens inside the app, outside the portfolio layout.
+    to: '/aghakarim-aynur',
+  },
   // {
   //   title: 'Tapşırıq Lövhəsi',
   //   description: 'Sürüklə-burax ilə işləyən, yerli yaddaşda saxlanan minimal kanban lövhəsi.',

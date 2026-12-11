@@ -1,0 +1,137 @@
+/* Animations for the /aghakarim-aynur page (loaded only with that route). */
+
+/* Hearts drifting up in the hero */
+@keyframes love-heart-rise {
+  0% {
+    transform: translateY(0) scale(0.6) rotate(-8deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: var(--heart-opacity, 0.7);
+  }
+  85% {
+    opacity: var(--heart-opacity, 0.7);
+  }
+  100% {
+    transform: translateY(calc(-1 * var(--heart-travel, 100svh))) scale(1.05) rotate(10deg);
+    opacity: 0;
+  }
+}
+
+.love-heart {
+  animation: love-heart-rise var(--heart-duration, 12s) linear var(--heart-delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+/* Trees falling from top to bottom of the New Year section.
+   The column is as tall as the section, so translateY(100%) = section height. */
+@keyframes love-tree-fall {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(calc(100% + 120px));
+  }
+}
+
+@keyframes love-tree-sway {
+  0%,
+  100% {
+    transform: rotate(-12deg) translateX(-6px);
+  }
+  50% {
+    transform: rotate(12deg) translateX(6px);
+  }
+}
+
+.love-tree-column {
+  animation: love-tree-fall var(--tree-duration, 12s) linear var(--tree-delay, 0s) infinite;
+  will-change: transform;
+}
+
+.love-tree {
+  animation: love-tree-sway var(--tree-sway, 3s) ease-in-out infinite;
+  transform-origin: 50% 0;
+}
+
+/* Gentle twinkle for stars */
+@keyframes love-twinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+.love-twinkle {
+  animation: love-twinkle var(--twinkle-duration, 2.6s) ease-in-out var(--twinkle-delay, 0s) infinite;
+}
+
+/* Letter unfolding out of the envelope */
+@keyframes love-letter-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.love-letter-in {
+  animation: love-letter-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+/* Soft heartbeat for the wax seal */
+@keyframes love-beat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  15% {
+    transform: scale(1.12);
+  }
+  30% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.08);
+  }
+}
+
+.love-beat {
+  animation: love-beat 2.4s ease-in-out infinite;
+}
+
+/* Lined writing paper */
+.love-paper {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent calc(2rem - 1px),
+    rgb(215 163 255 / 0.28) calc(2rem - 1px),
+    rgb(215 163 255 / 0.28) 2rem
+  );
+  background-position: 0 1.95rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .love-heart,
+  .love-tree-column,
+  .love-tree,
+  .love-twinkle,
+  .love-beat,
+  .love-letter-in {
+    animation: none;
+  }
+
+  .love-heart,
+  .love-tree-column {
+    display: none;
+  }
+}

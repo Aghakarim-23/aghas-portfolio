@@ -2,6 +2,53 @@
 
 @theme {
   --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Playfair Display', ui-serif, Georgia, serif;
+  --font-script: 'Dancing Script', 'Playfair Display', cursive;
+
+  /* Love page — built around #d7a3ff */
+  --color-lilac-50: #fbf6ff;
+  --color-lilac-100: #f4e8ff;
+  --color-lilac-200: #ead3ff;
+  --color-lilac-300: #d7a3ff;
+  --color-lilac-400: #c47cff;
+  --color-lilac-500: #ad55f5;
+  --color-lilac-600: #9238d9;
+  --color-lilac-700: #7529b0;
+  --color-lilac-800: #5c2189;
+  --color-lilac-900: #3f175e;
+  --color-lilac-950: #26093d;
+
+  /* New Year section — built around #00b01a */
+  --color-pine-50: #ecfdf0;
+  --color-pine-100: #d0fadb;
+  --color-pine-200: #a3f2b6;
+  --color-pine-300: #66e283;
+  --color-pine-400: #2ccb4e;
+  --color-pine-500: #00b01a;
+  --color-pine-600: #008f16;
+  --color-pine-700: #037016;
+  --color-pine-800: #085817;
+  --color-pine-900: #094916;
+  --color-pine-950: #02290a;
+
+  --animate-modal-in: modal-in 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+
+  @keyframes modal-in {
+    from {
+      opacity: 0;
+      transform: translateY(16px) scale(0.96);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog {
+    animation: none !important;
+  }
 }
 
 @layer base {
