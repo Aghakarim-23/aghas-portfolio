@@ -1,6 +1,6 @@
 // Content for the /aghakarim-aynur page.
-// Edit the texts freely. Photos live in public/aghakarim-aynur/ — drop files named
-// 1.jpg … 4.jpg there (or change `src` below). Until then a soft placeholder is shown.
+// Edit the texts freely. Photos live in public/aghakarim-aynur/ — `src` must match the
+// file name exactly (including upper/lower-case extension). A missing file shows a placeholder.
 
 export const couple = {
   him: 'Ağakərim',
@@ -43,10 +43,26 @@ export const letter = {
 }
 
 export const photos = [
-  { src: '/aghakarim-aynur/1.jpg', alt: 'Ağakərim və Aynur — birlikdə ilk şəkil', caption: 'İlk şəklimiz' },
-  { src: '/aghakarim-aynur/2.jpg', alt: 'Ağakərim və Aynur gəzintidə', caption: 'Unudulmaz gəzinti' },
-  { src: '/aghakarim-aynur/3.jpg', alt: 'Ağakərim və Aynur gülümsəyir', caption: 'Ən sevdiyim gülüş' },
-  { src: '/aghakarim-aynur/4.jpg', alt: 'Ağakərim və Aynur birlikdə', caption: 'Biz' },
+  {
+    src: '/aghakarim-aynur/33AC63FA-34D2-4B68-98EB-16A2795B9F3F.PNG',
+    alt: 'Ağakərim və Aynur bol süfrə arxasında yan-yana oturub gülümsəyir',
+    caption: 'Süfrə başında',
+  },
+  {
+    src: '/aghakarim-aynur/E0182293-885D-4225-A5CD-75657DC3F619.jpg',
+    alt: 'Ağakərim və Aynur mavi daş divarlı güzgü qarşısında selfi çəkir, Aynur başını onun çiyninə qoyub',
+    caption: 'Güzgüdə biz',
+  },
+  {
+    src: '/aghakarim-aynur/60C3E592-C439-4674-901E-D0F9E7F490FA_SnapseedCopy.jpg',
+    alt: 'Ağakərim və Aynur ürək formalı şamları olan tortla gülümsəyir',
+    caption: 'Ürəkli şamlar',
+  },
+  {
+    src: '/aghakarim-aynur/7008a49e-1a9a-4cf4-9a1d-15783670abcf.JPG',
+    alt: 'Ağakərim və Aynur balaca bir qızın əllərindən tutaraq günəşli yolda gedir',
+    caption: 'Əl-ələ',
+  },
 ]
 
 export const wishes = [

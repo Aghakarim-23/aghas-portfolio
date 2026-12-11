@@ -12,7 +12,7 @@ npm run build    # output in dist/
 
 - `src/data/site.js` — name, role, bio, email, social links
 - `src/data/projects.js` — project cards (replace `#` demo/source links; use `to` for an internal route)
-- `src/data/love.js` — texts for the `/aghakarim-aynur` page; photos go in `public/aghakarim-aynur/1.jpg … 4.jpg`
+- `src/data/love.js` — texts for the `/aghakarim-aynur` page; photos go in `public/aghakarim-aynur/` (paths listed in `photos`)
 
 Routes use React Router (`BrowserRouter`). When deploying, the host must serve `index.html` for unknown paths (SPA fallback), otherwise `/aghakarim-aynur` returns 404 on refresh.
 

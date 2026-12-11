@@ -11,7 +11,7 @@ function Photo({ src, alt, caption, index }) {
     <figure
       className={`rounded-2xl bg-white p-3 pb-4 shadow-lg shadow-lilac-200/60 ring-1 ring-lilac-100 transition-transform duration-300 hover:z-10 hover:rotate-0 hover:scale-[1.03] ${TILTS[index % TILTS.length]}`}
     >
-      <div className="aspect-[4/5] overflow-hidden rounded-xl bg-lilac-100">
+      <div className="aspect-[3/4] overflow-hidden rounded-xl bg-lilac-100">
         {failed ? (
           <div className="grid h-full place-items-center bg-gradient-to-br from-lilac-100 via-lilac-200 to-lilac-300 text-lilac-700">
             <div className="text-center">
